@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>HTML Layout - Flexbox</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {box-sizing: border-box;}
+body {font-family: Arial, Helvetica, sans-serif; oncontextmenu="return false"}
+
+/* header */
+ header { 
+  background-color: #666;
+  padding: 20px;
+  height:252px;
+  text-align: center;
+  color: white; 
+} 
+body {
+    padding: 0px;
+    margin: 0px;
+ }
+header h1 {
+  font-size: 2.5rem;
+}
+
+/* Container for flexboxes */
+section {
+  display: flex;
+}
+
+/* navigation menu */
+nav {
+  flex: 1;
+    background-image:url('sea2.jpeg');background-size:cover;
+  padding: 15px;
+}
+
+/* Style list inside nav menu */
+nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+/* Style the content */
+article {
+  flex: 4;
+  background-color: #f1f1f1;
+  padding: 15px;
+  color: black;
+}
+
+/* 1rem=16px */
+article h2 {
+  font-size: 32px;
+ 
+}
+
+/* Style the footer */
+footer {
+  background-color: black;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+a {
+  text-decoration: none;
+}
+/* Responsive layout - makes the menu and the content sit on top of each other instead of next to each other */
+@media (max-width: 600px) {
+  section {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+<body>
+
+<header style="background-image:url('tokyo_fuji_full_hd_1080x213.png');background-size:cover;"><h1>Tokyo</h1></header>
+
+<section>
+  <nav>
+    <ul>
+      <li "text-color:red;><a href="city.html">LONDON</a></li>
+      <li "text-color:red;><a href="paris.html">PARIS</a></li>
+      <li "text-color:red;><a href="tokyo.html">TOKYO</a></li>
+    </ul>
+  </nav>
+  
+  <article>
+    <h2>TOKYO</h2>
+    <p>Tokyo,[a] officially the Tokyo Metropolis,[b] is the capital and most populous city of Japan. The population of the city proper was over 14 million as of 2023. 
+    <p>he Greater Tokyo Area, which includes Tokyo and parts of six neighboring prefectures, is the third-most populous metropolitan area in the world, with 33 million residents as of 2025.ying at the head of Tokyo Bay, Tokyo is part of the Kantō region, on the central coast of Honshu, Japan's largest island. It is Japan's economic center and the seat of the Japanese government and the Emperor of Japan. The Tokyo Metropolitan Government administers Tokyo's central 23 special wards, which formerly made up Tokyo City; various commuter towns and suburbs in its western area; and two outlying island chains, the Tokyo Islands. Although most of the world recognizes Tokyo as a city, since 1943 its governing structure has been more akin to that of a prefecture,with an accompanying Governor and Assembly taking precedence over the smaller municipal governments that make up the metropolis.Special wards in Tokyo include Chiyoda, the site of the National Diet Building and the Tokyo Imperial Palace; Shinjuku, the city's administrative center; and Shibuya, a hub of commerce and business.
+Tokyo, originally known as Edo, rose to political prominence in 1603 when it became the seat of the Tokugawa shogunate, and by the mid-18th century, Edo had evolved from a small fishing village into one of the largest cities in the world, with a population surpassing one million. After the Meiji Restoration (1868), the imperial capital in Kyoto was moved to Edo, and the city was renamed Tokyo (lit. 'Eastern Capital'). Tokyo was greatly damaged by the 1923 Great Kantō earthquake and by Allied bombing raids during World War II. Beginning in the late 1940s, Tokyo underwent rapid reconstruction and expansion, which fueled the Japanese economic miracle, in which Japan's economy became the second-largest in the world at the time, behind that of the United States.[14] As of 2025, Tokyo is home to 26 of the world's 500 largest companies, as listed in the annual Fortune Global 500.[15]Tokyo was the first city in Asia to host the Summer Olympics and Paralympics, in 1964, and also hosted in 2021. It hosted three G7 summits in 1979, 1986, and 1993. <a href="https://en.wikipedia.org/wiki/Tokyo">Read more</a></p>
+  </article>
+</section>
+
+<footer style=margin:top;><p>@ 2026 𝓗𝓲𝓶𝓪𝓷𝓼𝓱𝓾 𝓜𝓲𝓼𝓱𝓻𝓪</p></footer>
+
+</body>
+</html>
